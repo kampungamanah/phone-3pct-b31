@@ -8,10 +8,10 @@ spoken by a phone whose battery just hit 3%.
 
 ## The line
 
-> I survived 4,000 photos, 2 drops, and your ex—at 3%, now YOU panic?
+> I survived 4,000 photos, 2 drops, and your ex's texts—at 3%, now YOU panic?
 
-- **67 characters** (cap: 140; target: ≤75)
-- **4 concrete specifics**: 4,000 photos, 2 drops, your ex, 3%
+- **75 characters** (cap: 140; target: ≤75)
+- **4 concrete specifics**: 4,000 photos, 2 drops, your ex's texts, 3%
 - **Contrast turn in the final clause**: a lifetime of surviving
   everything, then the owner is the one panicking
 - **Voice**: the phone itself, first person, dying with receipts

@@ -22,7 +22,7 @@ import re
 MAX_CHARS = 140
 
 CANDIDATES = [
-    "I survived 4,000 photos, 2 drops, and your ex—at 3%, now YOU panic?",
+    "I survived 4,000 photos, 2 drops, and your ex's texts—at 3%, now YOU panic?",
     "I'm at 3%: 1 bar, no charger, 6 miles home—and you opened TikTok?",
     "At 3%, I can save 1 photo, 1 text, or your dignity—choose fast, I'm napping.",
     "I carried Maps, music, and 47 tabs at 100%; at 3%, you navigate.",
